@@ -13,7 +13,7 @@ git clone --recurse-submodules https://github.com/Unity-Technologies/vscode-unit
 
 # Building
 
-##Prequisite
+## Prequisite
 - CSharp runtime environment.
 - [Node.js and npm](https://nodejs.org/en/)
 
@@ -40,7 +40,8 @@ Notice that while packaging the vsix, it is using a Makefile calling @echo which
 When the debugger is attached to Unity a process named UnityDebug.exe, or similar, is started.
 Attach the debugger to this process to step through the C# parts of the debugger.
 
-### Tip: To pause the process until a debugger has been attached, use this piece of code: 
+### Tip
+To pause the process until a debugger has been attached, use this piece of code: 
 ```csharp
 while (!Debugger.IsAttached)
 {
