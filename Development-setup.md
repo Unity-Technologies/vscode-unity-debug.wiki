@@ -20,8 +20,7 @@ git clone --recurse-submodules https://github.com/Unity-Technologies/vscode-unit
 ## CSharp debugger
 Do either of the following:
 1. Open the solution in a code editor such as Visual Studio, Rider, etc.
-1a. Then build from the code editor.
-
+   * Then build from the code editor.
 2. Build the sln project using msbuild or a similar csharp compiler.
 
 ## VSCode extension
