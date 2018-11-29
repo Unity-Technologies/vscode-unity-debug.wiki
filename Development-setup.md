@@ -14,7 +14,7 @@ git clone --recurse-submodules https://github.com/Unity-Technologies/vscode-unit
 # Building
 
 ## Prequisite
-- CSharp runtime environment.
+- [CSharp runtime environment](https://dotnet.microsoft.com/download)
 - [Node.js and npm](https://nodejs.org/en/)
 
 ## CSharp debugger
